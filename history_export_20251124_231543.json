@@ -1,0 +1,141 @@
+{
+  "export_timestamp": "2025-11-24 23:15:43",
+  "total_actions": 27,
+  "actions": [
+    {
+      "timestamp": "2025-11-24 22:40:09",
+      "action": "Поиск персонажа",
+      "details": "Найден: Morty Smith"
+    },
+    {
+      "timestamp": "2025-11-24 22:40:10",
+      "action": "Поиск персонажа",
+      "details": "Найден: Morty Smith"
+    },
+    {
+      "timestamp": "2025-11-24 22:40:11",
+      "action": "Поиск персонажа",
+      "details": "Найден: Morty Smith"
+    },
+    {
+      "timestamp": "2025-11-24 22:40:19",
+      "action": "Поиск персонажа",
+      "details": "Найден: Rick Sanchez"
+    },
+    {
+      "timestamp": "2025-11-24 22:41:58",
+      "action": "Поиск персонажа",
+      "details": "Найден: Summer Smith"
+    },
+    {
+      "timestamp": "2025-11-24 22:42:16",
+      "action": "Поиск персонажа",
+      "details": "Найден: Birdperson"
+    },
+    {
+      "timestamp": "2025-11-24 22:42:22",
+      "action": "Поиск персонажа",
+      "details": "Найден: Rick Sanchez"
+    },
+    {
+      "timestamp": "2025-11-24 22:42:25",
+      "action": "Поиск персонажа",
+      "details": "Найден: Morty Smith"
+    },
+    {
+      "timestamp": "2025-11-24 22:43:02",
+      "action": "Поиск персонажа",
+      "details": "Найден: Cowboy Morty"
+    },
+    {
+      "timestamp": "2025-11-24 22:43:41",
+      "action": "Поиск персонажа",
+      "details": "Найден: Mr. Meeseeks"
+    },
+    {
+      "timestamp": "2025-11-24 22:43:49",
+      "action": "Поиск персонажа",
+      "details": "Найден: Morty Smith"
+    },
+    {
+      "timestamp": "2025-11-24 22:44:19",
+      "action": "Поиск персонажа",
+      "details": "Найден: Rick Sanchez"
+    },
+    {
+      "timestamp": "2025-11-24 22:44:22",
+      "action": "Добавление в энциклопедию",
+      "details": "Rick Sanchez"
+    },
+    {
+      "timestamp": "2025-11-24 22:49:00",
+      "action": "Случайный персонаж",
+      "details": "Получен: Goomby"
+    },
+    {
+      "timestamp": "2025-11-24 22:49:02",
+      "action": "Случайный персонаж",
+      "details": "Получен: Yellow Headed Doctor"
+    },
+    {
+      "timestamp": "2025-11-24 22:49:05",
+      "action": "Случайный персонаж",
+      "details": "Получен: The President of the Miniverse"
+    },
+    {
+      "timestamp": "2025-11-24 22:49:08",
+      "action": "Случайный персонаж",
+      "details": "Получен: Shmooglite Runner"
+    },
+    {
+      "timestamp": "2025-11-24 22:49:23",
+      "action": "Добавление в энциклопедию",
+      "details": "Случайный: Shmooglite Runner"
+    },
+    {
+      "timestamp": "2025-11-24 23:10:06",
+      "action": "Энциклопедия",
+      "details": "Загружено 2 персонажей"
+    },
+    {
+      "timestamp": "2025-11-24 23:10:41",
+      "action": "Энциклопедия",
+      "details": "Загружено 1 персонажей"
+    },
+    {
+      "timestamp": "2025-11-24 23:10:41",
+      "action": "Удаление из энциклопедии",
+      "details": "Shmooglite Runner"
+    },
+    {
+      "timestamp": "2025-11-24 23:10:52",
+      "action": "Очистка энциклопедии",
+      "details": "Все персонажи удалены"
+    },
+    {
+      "timestamp": "2025-11-24 23:12:42",
+      "action": "Случайный персонаж",
+      "details": "Получен: Morty K-22"
+    },
+    {
+      "timestamp": "2025-11-24 23:12:45",
+      "action": "Добавление в энциклопедию",
+      "details": "Случайный: Morty K-22"
+    },
+    {
+      "timestamp": "2025-11-24 23:12:47",
+      "action": "Энциклопедия",
+      "details": "Загружено 1 персонажей"
+    },
+    {
+      "timestamp": "2025-11-24 23:12:56",
+      "action": "Очистка энциклопедии",
+      "details": "Все персонажи удалены"
+    },
+    {
+      "timestamp": "2025-11-24 23:15:37",
+      "action": "Просмотр истории",
+      "details": "Загружено 26 записей"
+    }
+  ]
+}
